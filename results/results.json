@@ -3,9 +3,9 @@
     "split": "temporal_holdout_cycles",
     "n_train": 14416,
     "n_test": 3605,
-    "rmse": 0.02671166919809801,
-    "mae": 0.020931367892593703,
-    "r2": 0.2384586350311796
+    "rmse": 0.026714400361849213,
+    "mae": 0.020934693090641086,
+    "r2": 0.23830289781489933
   },
   "external_membrane": {
     "split": "external_membrane_zenodo_4882713",
@@ -13,7 +13,7 @@
     "flux_loo_rmse": 40.25624126488526,
     "flux_loo_mae": 35.7781353758972,
     "flux_loo_r2": -0.26989843680661463,
-    "domain_note": "Lab PVDF/nanocomposite static performance (7 membranes) \u2014 not the UF field twin target; reported separately from cycle fouling RMSE."
+    "domain_note": "Lab PVDF/nanocomposite static performance (Sheet4; independent of UF field cycles) \u2014 reported separately from cycle fouling RMSE; small sample limits LOO flux R\u00b2."
   },
   "data_summary": {
     "n_cycles": 18021,
@@ -26,18 +26,18 @@
     "failures": 0,
     "drift_flags": 1,
     "latency_ms": {
-      "p50": 326.9665159998567,
-      "p95": 342.0999075999134
+      "p50": 306.21052200001486,
+      "p95": 348.763264600052
     },
     "sample_decisions": [
       {
         "cycle_index": 400,
         "ts": "2012-09-21 00:16:32",
-        "pred_rel_rise": 0.10008367456001771,
-        "actual_rel_rise": -0.1375184019113808,
-        "residual": -0.2376020764713985,
+        "pred_rel_rise": 0.11013153943481267,
+        "actual_rel_rise": -0.13751840191138087,
+        "residual": -0.24764994134619356,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.04676163807423029,
+          "pred_rel_rise": 0.03958451668970355,
           "J_LMH_setpoint": 38.66394008910882,
           "TMP0_kPa_setpoint": 28.165845832657162,
           "VFD": 0.9811341730855978,
@@ -52,11 +52,11 @@
       {
         "cycle_index": 600,
         "ts": "2012-10-18 01:18:13.250000",
-        "pred_rel_rise": -0.04314952580939835,
-        "actual_rel_rise": -0.0793982037215317,
-        "residual": -0.03624867791213335,
+        "pred_rel_rise": -0.04314952580939838,
+        "actual_rel_rise": -0.07939820372153172,
+        "residual": -0.03624867791213334,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.04759312941385422,
+          "pred_rel_rise": -0.047593129413854234,
           "J_LMH_setpoint": 35.2838753507246,
           "TMP0_kPa_setpoint": 30.650204934883927,
           "VFD": 2.056483095902874,
@@ -71,30 +71,30 @@
       {
         "cycle_index": 800,
         "ts": "2012-10-27 15:16:04",
-        "pred_rel_rise": 0.07204732096577833,
-        "actual_rel_rise": 0.0817011024695486,
-        "residual": 0.009653781503770276,
+        "pred_rel_rise": 0.07204732096577836,
+        "actual_rel_rise": 0.08170110246954865,
+        "residual": 0.00965378150377029,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.06650050388201223,
-          "J_LMH_setpoint": 45.75104599251409,
+          "pred_rel_rise": -0.06596905725447727,
+          "J_LMH_setpoint": 45.7510459925141,
           "TMP0_kPa_setpoint": 23.392232480598242,
           "VFD": 1.663464137145318,
           "Qfeed": 31.73337254036344,
           "TMP0_kPa": 23.392232480598242,
           "bw_s": 33.32848772489746,
           "Qbw_GPM": 23.868465651859516,
-          "J_LMH": 45.75104599251409,
+          "J_LMH": 45.7510459925141,
           "R_ini": 2672902567217.2705
         }
       },
       {
         "cycle_index": 1000,
         "ts": "2012-11-05 10:10:17",
-        "pred_rel_rise": 0.013084402183809175,
-        "actual_rel_rise": 0.0222334591382264,
-        "residual": 0.009149056954417225,
+        "pred_rel_rise": 0.01308440218380918,
+        "actual_rel_rise": 0.022233459138226497,
+        "residual": 0.009149056954417317,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.04327560279347563,
+          "pred_rel_rise": -0.044202100719263414,
           "J_LMH_setpoint": 38.929174786656006,
           "TMP0_kPa_setpoint": 23.742029022909765,
           "VFD": 1.2460565965387935,
@@ -110,14 +110,14 @@
         "cycle_index": 1200,
         "ts": "2012-11-11 11:11:10",
         "pred_rel_rise": 0.09762146907766213,
-        "actual_rel_rise": 0.0972843206356233,
-        "residual": -0.00033714844203883154,
+        "actual_rel_rise": 0.09728432063562331,
+        "residual": -0.00033714844203881766,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.04248162330138405,
+          "pred_rel_rise": -0.04248162330138406,
           "J_LMH_setpoint": 44.5161650569319,
           "TMP0_kPa_setpoint": 33.794483987194155,
           "VFD": 1.2609724706531948,
-          "Qfeed": 28.11525,
+          "Qfeed": 28.115250000000003,
           "TMP0_kPa": 33.794483987194155,
           "bw_s": 130.1610675869173,
           "Qbw_GPM": 19.503,
@@ -128,11 +128,11 @@
       {
         "cycle_index": 1400,
         "ts": "2012-12-12 17:34:15.999071896",
-        "pred_rel_rise": 0.06711223959105458,
-        "actual_rel_rise": 0.0581040966168369,
-        "residual": -0.009008142974217682,
+        "pred_rel_rise": 0.06555187811365065,
+        "actual_rel_rise": 0.05810409661683691,
+        "residual": -0.0074477814968137435,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.04037789745515556,
+          "pred_rel_rise": -0.040377897455155555,
           "J_LMH_setpoint": 43.393919703575676,
           "TMP0_kPa_setpoint": 28.316654547992503,
           "VFD": 0.9751021471124338,
@@ -147,30 +147,30 @@
       {
         "cycle_index": 1600,
         "ts": "2013-03-22 16:39:38.581442966",
-        "pred_rel_rise": 0.074976562261788,
-        "actual_rel_rise": 0.0760518066600597,
+        "pred_rel_rise": 0.07497656226178803,
+        "actual_rel_rise": 0.07605180666005973,
         "residual": 0.0010752443982716964,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.006193089541270794,
+          "pred_rel_rise": -0.007605216225734364,
           "J_LMH_setpoint": 51.700397063515204,
-          "TMP0_kPa_setpoint": 31.205500719689173,
+          "TMP0_kPa_setpoint": 31.20550071968917,
           "VFD": 1.0235825244081436,
           "Qfeed": 18.306455257344012,
-          "TMP0_kPa": 31.205500719689173,
+          "TMP0_kPa": 31.20550071968917,
           "bw_s": 316.92364293601975,
           "Qbw_GPM": 23.155779181717463,
           "J_LMH": 51.700397063515204,
-          "R_ini": 3638758653171.649
+          "R_ini": 3638758653171.6494
         }
       },
       {
         "cycle_index": 1800,
         "ts": "2013-03-30 10:20:30.397670279",
-        "pred_rel_rise": 0.06173434726896676,
-        "actual_rel_rise": 0.0650688915431494,
-        "residual": 0.0033345442741826437,
+        "pred_rel_rise": 0.06173434726896677,
+        "actual_rel_rise": 0.06506889154314943,
+        "residual": 0.0033345442741826645,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.005844639886089061,
+          "pred_rel_rise": 0.003146480757078023,
           "J_LMH_setpoint": 43.50565874730957,
           "TMP0_kPa_setpoint": 38.84683988088482,
           "VFD": 1.1515749917137517,
@@ -185,11 +185,11 @@
       {
         "cycle_index": 2000,
         "ts": "2013-05-31 02:51:33.273443390",
-        "pred_rel_rise": 0.08346658471108258,
-        "actual_rel_rise": 0.076198565669296,
+        "pred_rel_rise": 0.08346658471108263,
+        "actual_rel_rise": 0.07619856566929606,
         "residual": -0.007268019041786575,
         "recommended_setpoint": {
-          "pred_rel_rise": -0.026184294566583825,
+          "pred_rel_rise": -0.02338884900368219,
           "J_LMH_setpoint": 44.819271800950254,
           "TMP0_kPa_setpoint": 54.99006661093374,
           "VFD": 1.1281879278197475,
@@ -205,17 +205,17 @@
         "cycle_index": 2200,
         "ts": "2013-06-06 05:19:58.025510425",
         "pred_rel_rise": 0.2086716323377527,
-        "actual_rel_rise": 0.2028188198849909,
-        "residual": -0.005852812452761813,
+        "actual_rel_rise": 0.20281881988499095,
+        "residual": -0.0058528124527617575,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.05397285908673393,
+          "pred_rel_rise": 0.053972859086733965,
           "J_LMH_setpoint": 43.569288271351915,
           "TMP0_kPa_setpoint": 67.04076186043248,
           "VFD": 0.9937034412234499,
           "Qfeed": 19.02319534290356,
           "TMP0_kPa": 67.04076186043248,
           "bw_s": 380.9956535765452,
-          "Qbw_GPM": 14.031021327002945,
+          "Qbw_GPM": 14.031021327002943,
           "J_LMH": 43.569288271351915,
           "R_ini": 3552497373082.865
         }
@@ -223,11 +223,11 @@
       {
         "cycle_index": 2400,
         "ts": "2013-06-09 11:00:01.025571156",
-        "pred_rel_rise": 0.13703372856840568,
-        "actual_rel_rise": 0.0894051689810306,
-        "residual": -0.04762855958737508,
+        "pred_rel_rise": 0.13703372856840573,
+        "actual_rel_rise": 0.08940516898103068,
+        "residual": -0.04762855958737505,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.06625444326734921,
+          "pred_rel_rise": 0.05674732264803952,
           "J_LMH_setpoint": 46.123145274697976,
           "TMP0_kPa_setpoint": 39.38452627406364,
           "VFD": 0.925360062,
@@ -242,11 +242,11 @@
       {
         "cycle_index": 2600,
         "ts": "2013-07-17 16:29:00",
-        "pred_rel_rise": 0.04783023630150998,
-        "actual_rel_rise": 0.0797316763433626,
-        "residual": 0.03190144004185262,
+        "pred_rel_rise": 0.04783023630151002,
+        "actual_rel_rise": 0.07973167634336265,
+        "residual": 0.03190144004185263,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.04299913518782724,
+          "pred_rel_rise": 0.0429991351878273,
           "J_LMH_setpoint": 43.234303069624,
           "TMP0_kPa_setpoint": 40.33061465534922,
           "VFD": 0.9449260035837034,
@@ -261,11 +261,11 @@
       {
         "cycle_index": 2800,
         "ts": "2013-07-31 15:23:00",
-        "pred_rel_rise": 0.04989371715698035,
-        "actual_rel_rise": 0.1079057919733192,
-        "residual": 0.058012074816338854,
+        "pred_rel_rise": 0.04989371715698042,
+        "actual_rel_rise": 0.10790579197331929,
+        "residual": 0.05801207481633887,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.036878791120046384,
+          "pred_rel_rise": 0.03687879112004643,
           "J_LMH_setpoint": 44.5876591954379,
           "TMP0_kPa_setpoint": 41.36989117826531,
           "VFD": 0.9268231152951357,
@@ -280,18 +280,18 @@
       {
         "cycle_index": 3000,
         "ts": "2013-08-11 12:01:00",
-        "pred_rel_rise": 0.10386567826049914,
-        "actual_rel_rise": 0.0917435430879571,
-        "residual": -0.012122135172542042,
+        "pred_rel_rise": 0.1038656782604992,
+        "actual_rel_rise": 0.09174354308795718,
+        "residual": -0.012122135172542015,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.03655120867859954,
+          "pred_rel_rise": 0.03655120867859959,
           "J_LMH_setpoint": 44.086177618809735,
-          "TMP0_kPa_setpoint": 39.292865891937666,
+          "TMP0_kPa_setpoint": 39.29286589193766,
           "VFD": 0.9408754483463531,
           "Qfeed": 18.59167808495,
-          "TMP0_kPa": 39.292865891937666,
+          "TMP0_kPa": 39.29286589193766,
           "bw_s": 420.0,
-          "Qbw_GPM": 14.533621620207352,
+          "Qbw_GPM": 14.533621620207356,
           "J_LMH": 44.086177618809735,
           "R_ini": 2849970138196.388
         }
@@ -299,11 +299,11 @@
       {
         "cycle_index": 3200,
         "ts": "2013-08-18 03:49:00",
-        "pred_rel_rise": 0.08462021847305211,
-        "actual_rel_rise": 0.0679372853603752,
-        "residual": -0.016682933112676906,
+        "pred_rel_rise": 0.08462021847305214,
+        "actual_rel_rise": 0.06793728536037524,
+        "residual": -0.016682933112676893,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.04684135122478651,
+          "pred_rel_rise": 0.046841351224786554,
           "J_LMH_setpoint": 44.45266946347999,
           "TMP0_kPa_setpoint": 48.52598674765365,
           "VFD": 0.9458138328110336,
@@ -318,30 +318,30 @@
       {
         "cycle_index": 3400,
         "ts": "2013-08-24 18:54:06.450720025",
-        "pred_rel_rise": 0.049695782748575563,
-        "actual_rel_rise": 0.0193676060564618,
-        "residual": -0.030328176692113764,
+        "pred_rel_rise": 0.049695782748575605,
+        "actual_rel_rise": 0.019367606056461817,
+        "residual": -0.030328176692113788,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.0482311737070519,
-          "J_LMH_setpoint": 44.517928156236096,
+          "pred_rel_rise": 0.04823117370705197,
+          "J_LMH_setpoint": 44.51792815623609,
           "TMP0_kPa_setpoint": 55.92815574967377,
           "VFD": 1.010993822105578,
           "Qfeed": 19.074017276752475,
           "TMP0_kPa": 55.92815574967377,
           "bw_s": 480.0,
           "Qbw_GPM": 13.589005834385976,
-          "J_LMH": 44.517928156236096,
-          "R_ini": 3897572016102.225
+          "J_LMH": 44.51792815623609,
+          "R_ini": 3897572016102.2256
         }
       },
       {
         "cycle_index": 3600,
         "ts": "2013-10-10 00:29:09.216000311",
-        "pred_rel_rise": 0.01935720689585132,
-        "actual_rel_rise": 0.0369183678271607,
-        "residual": 0.017561160931309383,
+        "pred_rel_rise": 0.019220396508010894,
+        "actual_rel_rise": 0.036918367827160736,
+        "residual": 0.017697971319149842,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.021107098528983972,
+          "pred_rel_rise": 0.019438548863332804,
           "J_LMH_setpoint": 44.75945407498674,
           "TMP0_kPa_setpoint": 56.07187722094255,
           "VFD": 1.0012543730047734,
@@ -356,49 +356,49 @@
       {
         "cycle_index": 3800,
         "ts": "2013-10-13 06:31:09.216000311",
-        "pred_rel_rise": 0.06780625687230571,
-        "actual_rel_rise": 0.1009125555453396,
-        "residual": 0.033106298673033885,
+        "pred_rel_rise": 0.06780625687230578,
+        "actual_rel_rise": 0.10091255554533962,
+        "residual": 0.03310629867303384,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.012841766126624935,
-          "J_LMH_setpoint": 44.13313377722114,
+          "pred_rel_rise": 0.013735264503503892,
+          "J_LMH_setpoint": 44.13313377722115,
           "TMP0_kPa_setpoint": 39.19111286311052,
           "VFD": 0.9407387355,
           "Qfeed": 20.61907503319305,
           "TMP0_kPa": 39.19111286311052,
           "bw_s": 49.457768450214,
           "Qbw_GPM": 13.67982710505,
-          "J_LMH": 44.13313377722114,
+          "J_LMH": 44.13313377722115,
           "R_ini": 4585036145160.129
         }
       },
       {
         "cycle_index": 4000,
         "ts": "2013-10-25 05:32:06.744979113",
-        "pred_rel_rise": 0.05704965514825008,
-        "actual_rel_rise": 0.0676787371171876,
-        "residual": 0.010629081968937519,
+        "pred_rel_rise": 0.05704965514825013,
+        "actual_rel_rise": 0.06767873711718764,
+        "residual": 0.010629081968937505,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.033962327377621886,
-          "J_LMH_setpoint": 43.50698652559406,
-          "TMP0_kPa_setpoint": 45.42119821583113,
-          "VFD": 0.9897615062575887,
-          "Qfeed": 20.422893796737384,
-          "TMP0_kPa": 45.42119821583113,
-          "bw_s": 50.37388209766933,
-          "Qbw_GPM": 32.85251118724706,
-          "J_LMH": 43.50698652559406,
-          "R_ini": 3327908225577.988
+          "pred_rel_rise": 0.033873445443849876,
+          "J_LMH_setpoint": 43.09152377010234,
+          "TMP0_kPa_setpoint": 42.250000953914466,
+          "VFD": 0.958947774268769,
+          "Qfeed": 20.75083994073485,
+          "TMP0_kPa": 42.250000953914466,
+          "bw_s": 60.0,
+          "Qbw_GPM": 32.91640015044514,
+          "J_LMH": 43.09152377010234,
+          "R_ini": 2563673524392.6206
         }
       },
       {
         "cycle_index": 4200,
         "ts": "2013-10-27 23:52:06.744979113",
-        "pred_rel_rise": 0.06539233076021803,
-        "actual_rel_rise": 0.0635541163359558,
-        "residual": -0.0018382144242622273,
+        "pred_rel_rise": 0.06539233076021807,
+        "actual_rel_rise": 0.06355411633595587,
+        "residual": -0.0018382144242621995,
         "recommended_setpoint": {
-          "pred_rel_rise": 0.03510665200825951,
+          "pred_rel_rise": 0.03510665200825955,
           "J_LMH_setpoint": 44.37127581823428,
           "TMP0_kPa_setpoint": 43.0888351952795,
           "VFD": 0.8869417718,
@@ -415,6 +415,6 @@
   "pareto_n": 6,
   "trl": {
     "level": 5,
-    "statement": "TRL5 \u2014 Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation."
+    "statement": "Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation."
   }
 }
