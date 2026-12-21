@@ -31,7 +31,7 @@ def main() -> int:
     plot_fouling_series(cycles)
     metrics["operational_replay"] = operational
     metrics["pareto_n"] = len(pareto)
-    metrics["trl"] = {
+    metrics["maturity"] = {
         "level": 5,
         "statement": (
             "Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; "
