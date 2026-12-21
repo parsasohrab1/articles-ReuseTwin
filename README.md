@@ -1,11 +1,9 @@
 
-**TRL5:** TRL5 — Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation.
-
 # articles-ReuseTwin
 
 **Digital twin** for industrial UF reuse / membrane trains: predicts cycle **relative resistance rise** (`rel_rise`) from field operating variables, searches **Pareto setpoints** (fouling vs flux vs TMP), and replays decisions over the cycle timeline.
 
-**Author:** Mohammad Parsa Sohrabi  
+**Author:** Mohammad Parsa Sohrabi (محمد پارسا سهرابی)  
 **Affiliation:** Petro Pala Toos, Tehran, Iran
 
 ## Quick start
@@ -40,9 +38,9 @@ Download: `python3 scripts/download_data.py` (copies from `/tmp/shardB-data` whe
 
 Outputs: `results/results.json`, `results/pareto_setpoints.json`, `results/operational_replay.json`, `figures/`.
 
-## TRL 5 scope (honest)
+## Maturity level 5 scope (honest)
 
-**Claim:** TRL **5** — twin + optimiser validated on **full Zenodo UF field cycles** (~18k segments, 2012–2015) with temporal hold-out, independent **lab membrane** dataset for domain-separated external metrics, and operational replay with latency / drift flags.
+**Claim:** **Maturity level 5** — twin + optimiser validated on **full Zenodo UF field cycles** (~18k segments, 2012–2015) with temporal hold-out, independent **lab membrane** dataset for domain-separated external metrics, and operational replay with latency / drift flags.
 
 **Not claimed:** Live plant closed-loop control, RO stage dynamics, or transfer of UF fouling model to lab flux without domain gap (external R² may be negative on n=11 membranes).
 
@@ -51,6 +49,7 @@ Outputs: `results/results.json`, `results/pareto_setpoints.json`, `results/opera
 | Primary full field dataset | ✅ Zenodo `cycle_table.csv` |
 | External second real membrane dataset | ✅ Zenodo 4882713 Sheet4 (11 membranes) |
 | Temporal split on cycles | ✅ |
+| Named baselines (mean, persistence, ridge) | ✅ `temporal_holdout.baselines` in `results.json` |
 | MOO / decision output | ✅ `pareto_setpoints.json` |
 | Operational replay | ✅ |
 | Unit tests + one-command run | ✅ |

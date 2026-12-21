@@ -5,8 +5,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import LeaveOneOut
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
 
 from reusetwin.config import RESULTS, TARGET_COL, TEMPORAL_TEST_FRAC
 from reusetwin.ingest import load_cycles, load_membrane_performance, temporal_split_cycles
@@ -17,18 +21,55 @@ def _rmse(y_true, y_pred) -> float:
     return float(np.sqrt(mean_squared_error(y_true, y_pred)))
 
 
+def _metrics_block(y_true, y_pred) -> dict:
+    return {
+        "rmse": _rmse(y_true, y_pred),
+        "mae": float(mean_absolute_error(y_true, y_pred)),
+        "r2": float(r2_score(y_true, y_pred)),
+    }
+
+
 def evaluate_temporal(cycles: pd.DataFrame) -> dict:
     train, test = temporal_split_cycles(cycles, TEMPORAL_TEST_FRAC)
     model = train_fouling_model(train)
     y_true = test[TARGET_COL].values
     y_pred = predict_fouling(model, test)
+
+    cols = [c for c in model.feature_cols if c in train.columns]
+    mean_const = float(train[TARGET_COL].mean())
+    y_mean = np.full_like(y_true, mean_const, dtype=float)
+
+    # Persistence: previous cycle rel_rise on the sorted timeline (test rows are a tail slice).
+    prev = cycles[TARGET_COL].shift(1)
+    y_persist = prev.iloc[test.index].fillna(mean_const).values
+
+    ridge = Pipeline(
+        [
+            ("imp", SimpleImputer(strategy="median")),
+            ("sc", StandardScaler()),
+            ("rg", Ridge(alpha=1.0, random_state=42)),
+        ]
+    )
+    ridge.fit(train[cols], train[TARGET_COL])
+    y_ridge = ridge.predict(test[cols])
+
     return {
         "split": "temporal_holdout_cycles",
         "n_train": int(len(train)),
         "n_test": int(len(test)),
-        "rmse": _rmse(y_true, y_pred),
-        "mae": float(mean_absolute_error(y_true, y_pred)),
-        "r2": float(r2_score(y_true, y_pred)),
+        **_metrics_block(y_true, y_pred),
+        "production_model": "gradient_boosting",
+        "baselines": {
+            "global_mean": {**_metrics_block(y_true, y_mean), "description": "constant training-set mean rel_rise"},
+            "persistence_prev_cycle": {
+                **_metrics_block(y_true, y_persist),
+                "description": "previous cycle rel_rise on the temporal sequence",
+            },
+            "ridge_regression": {
+                **_metrics_block(y_true, y_ridge),
+                "description": "ridge on the same operating features as the twin",
+            },
+        },
     }
 
 

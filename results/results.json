@@ -5,7 +5,28 @@
     "n_test": 3605,
     "rmse": 0.026714400361849213,
     "mae": 0.020934693090641086,
-    "r2": 0.23830289781489933
+    "r2": 0.23830289781489933,
+    "production_model": "gradient_boosting",
+    "baselines": {
+      "global_mean": {
+        "rmse": 0.03751719037325182,
+        "mae": 0.02708421982378311,
+        "r2": -0.5022840514612421,
+        "description": "constant training-set mean rel_rise"
+      },
+      "persistence_prev_cycle": {
+        "rmse": 0.04758568497982451,
+        "mae": 0.03857513093565509,
+        "r2": -1.416818814022775,
+        "description": "previous cycle rel_rise on the temporal sequence"
+      },
+      "ridge_regression": {
+        "rmse": 0.03489847422183905,
+        "mae": 0.023527305741618022,
+        "r2": -0.2998831743259618,
+        "description": "ridge on the same operating features as the twin"
+      }
+    }
   },
   "external_membrane": {
     "split": "external_membrane_zenodo_4882713",
@@ -26,8 +47,8 @@
     "failures": 0,
     "drift_flags": 1,
     "latency_ms": {
-      "p50": 306.21052200001486,
-      "p95": 348.763264600052
+      "p50": 299.8111880000067,
+      "p95": 303.88891619999754
     },
     "sample_decisions": [
       {
@@ -413,7 +434,7 @@
     ]
   },
   "pareto_n": 6,
-  "trl": {
+  "maturity": {
     "level": 5,
     "statement": "Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation."
   }

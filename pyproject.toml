@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "reusetwin"
 version = "0.1.0"
-description = "Industrial water reuse digital twin with multi-objective setpoint optimisation (TRL5)"
+description = "Industrial water reuse digital twin with multi-objective setpoint optimisation (maturity level 5)"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
